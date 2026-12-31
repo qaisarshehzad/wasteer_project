@@ -1,0 +1,6 @@
+path: /content/wasteer_project/dataset
+train: images/train
+val: images/val
+nc: 1
+names:
+- gas_cylinder
